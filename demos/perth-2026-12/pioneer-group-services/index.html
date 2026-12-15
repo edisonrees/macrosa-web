@@ -1,0 +1,35 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Pioneer Group Services, Perth (concept mock-up)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#ebeef3;--ink:#182033;--ac:#2b6cb0;--soft:#d6e1ee;--line:#bccbde;--dark:#152440;--r1:3px;--r2:0px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+h1,h2,h3,.mark{font-family:"Unbounded",Georgia,serif;line-height:1.08;margin:0 0 .5em}h2{font-size:clamp(26px,3.4vw,36px)}
+a{color:var(--ac)}.wrap{max-width:1080px;margin:0 auto;padding:0 22px}.muted{color:color-mix(in srgb,var(--ink) 70%,var(--bg))}
+.note{background:var(--dark);color:var(--soft);font-size:14px;padding:9px 18px;text-align:center}.note a{color:var(--soft)}
+.btn{display:inline-block;background:var(--ac);color:var(--bg);padding:12px 20px;border-radius:var(--r1);text-decoration:none;font-weight:600}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+section{padding:52px 0;border-top:1px solid var(--line)}
+.hrs{border-collapse:collapse;width:100%;max-width:420px}.hrs th,.hrs td{padding:8px 0;border-bottom:1px solid var(--line);text-align:left}.hrs td{text-align:right;font-weight:600}
+.live{margin-top:14px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r2);background:var(--soft);min-height:52px}
+.sk span{display:block;height:11px;border-radius:2px;background:var(--line);margin:4px 0;animation:pulse 1s ease-in-out infinite}.sk span+span{width:60%}
+@keyframes pulse{50%{opacity:.45}}@media(prefers-reduced-motion:reduce){.sk span{animation:none}}.livetxt{margin:0;font-weight:600}
+.ph{margin:0;aspect-ratio:4/3;border:2px dashed var(--line);border-radius:var(--r2);display:grid;place-items:center;background:var(--soft);color:color-mix(in srgb,var(--ink) 60%,var(--bg));font-size:14px}
+.enq{display:grid;gap:12px;max-width:520px}.enq label{display:grid;gap:4px;font-weight:600;font-size:15px}
+.enq input,.enq textarea{font:inherit;padding:10px 12px;border:1.5px solid var(--line);border-radius:var(--r1);background:var(--bg);color:var(--ink)}
+.enq button{font:inherit;font-weight:600;padding:12px;border:0;border-radius:var(--r1);background:var(--ink);color:var(--bg);cursor:pointer}
+.tag{margin:0;font-size:13px;text-transform:uppercase;letter-spacing:1.5px;color:var(--ac);font-weight:700}.done{margin:0;padding:10px;background:var(--soft);border-radius:var(--r1)}
+footer{background:var(--dark);color:var(--soft);padding:34px 0;font-size:15px}footer a{color:var(--soft)}footer details{margin:8px 0}footer summary{cursor:pointer;font-weight:600}
+.reply{border:1.5px solid var(--ac);border-radius:var(--r2);padding:16px 18px;margin-top:28px}
+.since b{font-family:"Unbounded";font-size:56px;color:var(--ac);display:block;line-height:1}
+ul.svc{list-style:none;padding:0;margin:0;columns:2;column-gap:40px}ul.svc li{padding:10px 0;border-bottom:1px solid var(--line);break-inside:avoid}
+@media(max-width:760px){ul.svc{columns:1}}
+body{background:var(--soft)}.card{max-width:620px;margin:40px auto;background:var(--bg);border:1.5px solid var(--line);border-radius:var(--r2);padding:34px 30px}.card h1{font-size:clamp(34px,6vw,52px)}.kick{font-weight:700;color:var(--ac);letter-spacing:2px;text-transform:uppercase;font-size:13px}
+.card section{padding:28px 0}.big{font-size:28px;font-weight:700;text-decoration:none}</style></head><body><div class="note">Concept mock-up by Caisson AI for Pioneer Group Services. This is not the business’s official website. Details are from its Yellow Pages listing and Wix site, December 2026.</div><main class="card"><p class="kick">Commercial cleaning, Perth</p><h1>Pioneer Group Services</h1><p>Clean spaces, done properly. Commercial cleaning across Perth.</p><a class="big" href="tel:0467680894">0467 680 894</a>
+<section><h2>Services</h2><ul class="svc"><li>Commercial cleaning</li><li>Quality cleaning, professional staff</li></ul></section><section><h2>Hours</h2><p class="muted">Opening hours would go here once confirmed.</p><div class="live" aria-live="polite"><div class="sk" aria-hidden="true"><span></span><span></span></div><p class="livetxt" hidden></p></div>
+<script>(function(){var H=[];var el=document.currentScript.previousElementSibling;var t=el.querySelector('.livetxt'),s=el.querySelector('.sk');setTimeout(function(){var n=new Date(new Date().toLocaleString('en-US',{timeZone:'Australia/Perth'}));var d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][n.getDay()];var r=H.filter(function(x){return x[0]===d})[0];var msg;if(!H.length){msg='Hours not published yet. Call ahead to check.'}else if(!r||!r[1]){msg='Closed today ('+d+').'}else{var m=n.getHours()*60+n.getMinutes();function mm(x){var p=x.split(':');return p[0]*60+ +p[1]}msg=(m>=mm(r[1])&&m<mm(r[2]))?'Open now, until '+r[2]+' Perth time.':'Closed right now. Today: '+r[1]+' to '+r[2]+'.'}t.textContent=msg;t.hidden=false;s.remove()},700)})();</script></section><section><h2>Where</h2><p class="addr">Perth WA</p><p><a href="tel:0467680894">0467 680 894</a></p></section><section><h2>Enquiry</h2><form class="enq" onsubmit="event.preventDefault();this.querySelector('.done').hidden=false">
+<p class="tag">Mock-up form. It does not send anything.</p>
+<label>Your name<input name="n" autocomplete="name" required></label>
+<label>Phone or email<input name="c" required></label>
+<label>What do you need?<textarea name="m" rows="3" required></textarea></label>
+<button type="submit">Send enquiry (mock-up)</button>
+<p class="done" hidden>This is only a mock-up, so nothing was sent. On the real site this would reach 0467 680 894.</p></form><div class="reply"><p><b>Like this direction?</b> Reply to the message Edison sent you, or email <a href="mailto:edison@caissonai.co">edison@caissonai.co</a>. If not, just ignore it.</p></div></section></main><footer><div class="wrap"><p>Pioneer Group Services, Perth WA. Mock-up by <a href="https://caissonai.co">Caisson AI</a>, not the official site.</p><details><summary>Privacy Policy (mock-up)</summary><p>This mock-up collects nothing: the form above does not send and there are no tracking scripts. A real site for Pioneer Group Services would say here what enquiry details are kept, why, and how to ask for them to be deleted.</p></details>
+<details><summary>Terms of Service (mock-up)</summary><p>This page is a design concept made by Caisson AI to show Pioneer Group Services an idea. It is not the business's official website, and nothing on it is an offer or a booking.</p></details></div></footer></body></html>
